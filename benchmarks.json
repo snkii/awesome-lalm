@@ -308,5 +308,15 @@
         "code":  null,
         "data":  null,
         "focus":  "unanswerable-question detection and abstention behavior in audio question answering"
+    },
+    {
+        "name":  "AICC Bench",
+        "release":  "2026-12",
+        "organization":  null,
+        "venue":  "arXiv\u002726",
+        "paper":  "https://arxiv.org/abs/2612.30293",
+        "code":  "https://huggingface.co/datasets/sungguk/aicc-bench/tree/main/scripts",
+        "data":  "https://huggingface.co/datasets/sungguk/aicc-bench",
+        "focus":  "search decisions and spoken answer accuracy at caller deadlines in multi-turn conversations"
     }
 ]
